@@ -1,0 +1,5 @@
+{
+  "expected_correct": 27,
+  "expected_brier": 0.176,
+  "how_you_measured": "I had no answer key, so this is a calculation from my own stated confidences, not a measurement against ground truth. I treated each confidence c as the probability that its verdict is correct. Expected correct is the sum of the 30 confidences (26.93, rounded to 27). Expected Brier is the average of c*(1.5*(1-c)^2) + (1-c)*(c^2 + (1-(1-c)/2)^2 + ((1-c)/2)^2), which is the PDF's formula weighted by the chance of being right (0.1764, rounded to 0.176). It is probably optimistic: several verdicts rest on official web pages or search snippets rather than the full treaty text, and c-09 and c-18 depend on how loosely worded claims were labelled, so the real score may be worse."
+}
